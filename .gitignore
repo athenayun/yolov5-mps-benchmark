@@ -1,0 +1,67 @@
+# =========================
+# External dependencies
+# =========================
+/yolov5/
+
+# =========================
+# Datasets
+# =========================
+/datasets/
+*.cache
+
+# =========================
+# Generated experiment outputs
+# =========================
+/runs/
+/outputs/
+
+# =========================
+# Model checkpoints and exports
+# =========================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.safetensors
+*.mlpackage/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Credentials
+# =========================
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Temporary files
+# =========================
+*.log
+*.tmp

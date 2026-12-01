@@ -1,0 +1,16 @@
+=== Environment Snapshot ===
+Captured at: 2026-12-01T15:54:33.747692+00:00
+Experiment: B00 - Historical Baseline
+
+=== Runtime ===
+Python: 3.11.17
+pip: 26.3
+
+=== Deep Learning Framework ===
+PyTorch: 2.15.0
+Torchvision: 0.29.2
+
+=== Hardware Acceleration ===
+MPS built: True
+MPS available: True
+CUDA available: False

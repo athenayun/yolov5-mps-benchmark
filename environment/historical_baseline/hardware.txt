@@ -1,0 +1,4 @@
+=== Compute Environment ===
+Chip: Apple M3
+CPU Cores: 8
+Unified Memory: 16 GB

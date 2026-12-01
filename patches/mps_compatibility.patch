@@ -1,0 +1,14 @@
+diff --git a/train.py b/train.py
+index f1e2262e..9161baa5 100644
+--- a/train.py
++++ b/train.py
+@@ -188,7 +188,8 @@ def train(hyp, opt, device, callbacks):
+     # Config
+     plots = not evolve and not opt.noplots  # create plots
+     cuda = device.type != "cpu"
+-    init_seeds(opt.seed + 1 + RANK, deterministic=True)
++    # Disable strict determinism on MPS due to unsupported deterministic operations.
++    init_seeds(opt.seed + 1 + RANK, deterministic=(device.type != "mps"))
+     with torch_distributed_zero_first(LOCAL_RANK):
+         data_dict = data_dict or check_dataset(data)  # check if None
+     train_path, val_path = data_dict["train"], data_dict["val"]

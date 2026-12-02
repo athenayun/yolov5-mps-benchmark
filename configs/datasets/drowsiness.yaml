@@ -1,0 +1,29 @@
+
+dataset_id: drowsiness_v11
+description: Driver drowsiness and distraction detection
+
+source:
+  provider: roboflow
+  workspace: saujanya-shankar
+  project: drowsiness-sgvf2
+  version: 11
+  format: yolov5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/saujanya-shankar/drowsiness-sgvf2/dataset/11
+
+paths:
+  root: datasets/drowsiness_v11
+  train: train/images
+  val: valid/images
+  test: test/images
+
+nc: 7
+
+names:
+  - awake
+  - distracted
+  - drowsy
+  - head drop
+  - phone
+  - smoking
+  - yawn

@@ -1,0 +1,24 @@
+
+experiment_id: SMOKE
+experiment_name: pipeline_smoke_test
+description: End-to-end pipeline verification on MPS
+
+dataset_config: configs/datasets/drowsiness_smoke.yaml
+
+model:
+  weights: yolov5s.pt
+
+training:
+  image_size: 320
+  batch_size: 4
+  epochs: 1
+  workers: 0
+  optimizer: SGD
+  seed: 0
+
+hardware:
+  device: mps
+  mps_fallback: true
+
+output:
+  root: runs

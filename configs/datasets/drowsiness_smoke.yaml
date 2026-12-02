@@ -1,0 +1,23 @@
+
+dataset_id: drowsiness_smoke
+description: Small dataset subset for pipeline verification
+
+source:
+  provider: local
+
+paths:
+  root: datasets/drowsiness_smoke
+  train: train/images
+  val: valid/images
+  test: test/images
+
+nc: 7
+
+names:
+  - awake
+  - distracted
+  - drowsy
+  - head drop
+  - phone
+  - smoking
+  - yawn

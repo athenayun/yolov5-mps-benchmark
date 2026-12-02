@@ -1,0 +1,23 @@
+experiment_id: B01
+experiment_name: mps_controlled_baseline
+description: Initial controlled YOLOv5s training on MPS
+
+dataset_config: configs/datasets/drowsiness.yaml
+
+model:
+  weights: yolov5s.pt
+
+training:
+  image_size: 640
+  batch_size: 8
+  epochs: 10
+  workers: 0
+  optimizer: SGD
+  seed: 0
+
+hardware:
+  device: mps
+  mps_fallback: true
+
+output:
+  root: runs
